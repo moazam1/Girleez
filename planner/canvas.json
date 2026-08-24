@@ -1,0 +1,33 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html",         "x": 0,    "y": 0,    "w": 559, "h": 794, "title": "Daily · one breath",  "print": "fixed" },
+    { "file": "Weekly.dc.html",       "x": 649,  "y": 0,    "w": 559, "h": 794, "title": "Weekly rhythm",       "print": "fixed" },
+    { "file": "SelfCareMenu.dc.html", "x": 1298, "y": 0,    "w": 559, "h": 794, "title": "Slow days menu",      "print": "fixed" },
+    { "file": "MoodTracker.dc.html",  "x": 1947, "y": 0,    "w": 559, "h": 794, "title": "Mood tracker",        "print": "fixed" },
+
+    { "file": "SoulJar.dc.html",      "x": 0,    "y": 984,  "w": 559, "h": 794, "title": "The soul jar",        "print": "fixed" },
+    { "file": "MindGarden.dc.html",   "x": 649,  "y": 984,  "w": 559, "h": 794, "title": "The mind garden",     "print": "fixed" },
+    { "file": "SleepMap.dc.html",     "x": 1298, "y": 984,  "w": 559, "h": 794, "title": "Star map · sleep",    "print": "fixed" },
+    { "file": "BookNook.dc.html",     "x": 1947, "y": 984,  "w": 559, "h": 794, "title": "The book nook",       "print": "fixed" },
+
+    { "file": "RainJar.dc.html",      "x": 0,    "y": 1968, "w": 559, "h": 794, "title": "The rain jar",        "print": "fixed" },
+    { "file": "Stickers.dc.html",     "x": 649,  "y": 1968, "w": 559, "h": 794, "title": "Stickers & accents",  "print": "fixed" }
+  ],
+  "annotations": [
+    {
+      "id": "design-dna",
+      "x": 0,
+      "y": -210,
+      "w": 460,
+      "text": "SLOW DAYS PLANNER — warm minimalist stationery\n\nPaper #FAF8F5 · sand #F2EFEB · ink #2D2D2D\nType: Jost (spaced lowercase labels) + Cormorant Garamond italic (prompts, quotes)\nHighlighter key: dusty rose · apricot · buttercup · sage · sky indigo · lavender mist\n\nEvery page is A5 at 96ppi (559 × 794) with a 12pt type floor, so the set prints as-is.\nShared chrome on each page: J F M A M J J A S O N D month selector, M T W T F S S, date / week blanks."
+    },
+    {
+      "id": "jar-fillers",
+      "x": 0,
+      "y": 814,
+      "w": 460,
+      "text": "JAR FILLERS & GAMIFIED TRACKERS — every outline below is drawn hollow, to be coloured in against a side key.\n41 petals · 24 leaves · 31 stars · 28 book spines · 36 drops."
+    }
+  ],
+  "launch": { "view": "canvas" }
+}

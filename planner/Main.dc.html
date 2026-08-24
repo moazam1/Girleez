@@ -1,0 +1,252 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&display=swap">
+  <style>
+    body { margin:0; background:#FAF8F5; color:#2D2D2D;
+           font-family:'Jost','Century Gothic','Avenir Next',sans-serif; }
+    a { color:#8C6F63; } a:hover { color:#6F5549; }
+    svg { display:block; }
+    .lbl { font-size:12px; letter-spacing:.34em; color:#8C8579; }
+    .ser { font-family:'Cormorant Garamond',Garamond,Georgia,serif; font-style:italic; color:#9A9186; }
+    .ttl { font-size:15px; letter-spacing:.42em; color:#2D2D2D; }
+    .mo  { width:19px; height:19px; display:flex; align-items:center; justify-content:center;
+           font-size:12px; letter-spacing:.06em; color:#A79E92; }
+    .dash { flex:1; border-bottom:1px solid #E2DCD3; height:0; }
+    .ring { width:13px; height:13px; border:1px solid #C3BAAD; border-radius:50%; flex:none; }
+  </style>
+</helmet>
+
+<div style="width:559px; height:794px; box-sizing:border-box; padding:30px; background:#FAF8F5; display:flex; flex-direction:column;">
+
+  <!-- month selector + date -->
+  <div style="display:flex; align-items:center; justify-content:space-between;">
+    <div style="display:flex; gap:5px; align-items:center;">
+      <span class="mo">J</span>
+      <span class="mo">F</span>
+      <span class="mo">M</span>
+      <span class="mo">A</span>
+      <span class="mo">M</span>
+      <span class="mo">J</span>
+      <span class="mo">J</span>
+      <span class="mo" style="border:1px solid {{accent}}; border-radius:50%; color:#2D2D2D;">A</span>
+      <span class="mo">S</span>
+      <span class="mo">O</span>
+      <span class="mo">N</span>
+      <span class="mo">D</span>
+    </div>
+    <div style="display:flex; align-items:baseline; gap:8px; width:150px;">
+      <span class="lbl">date</span><span class="dash"></span>
+    </div>
+  </div>
+
+  <div style="height:9px;"></div>
+
+  <div style="display:flex; align-items:center; justify-content:space-between;">
+    <div style="display:flex; gap:5px; align-items:center;">
+      <span class="mo">M</span>
+      <span class="mo">T</span>
+      <span class="mo" style="border:1px solid {{accent}}; border-radius:50%; color:#2D2D2D;">W</span>
+      <span class="mo">T</span>
+      <span class="mo">F</span>
+      <span class="mo">S</span>
+      <span class="mo">S</span>
+    </div>
+    <div style="display:flex; align-items:baseline; gap:8px; width:150px;">
+      <span class="lbl">week</span><span class="dash"></span>
+    </div>
+  </div>
+
+  <hr style="border:0; border-top:1px solid #E2DCD3; margin:13px 0;">
+
+  <div style="display:flex; align-items:baseline; justify-content:space-between;">
+    <div class="ttl">o n e &nbsp;b r e a t h</div>
+    <div class="ser" style="font-size:16px;">today, held lightly</div>
+  </div>
+
+  <div style="height:15px;"></div>
+
+  <div style="background:#F2EFEB; padding:12px 15px;">
+    <div class="lbl" style="font-size:12px;">today i want to feel</div>
+    <div style="display:flex; align-items:flex-end; margin-top:10px;">
+      <span class="dash" style="border-bottom:1px solid {{accent}};"></span>
+    </div>
+  </div>
+
+  <div style="height:15px;"></div>
+
+  <div style="flex:1; display:flex; gap:22px; min-height:0;">
+
+    <div style="flex:1; display:flex; flex-direction:column; min-height:0;">
+      <div class="lbl">t o p &nbsp;t h r e e</div>
+      <div style="height:11px;"></div>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <div style="display:flex; align-items:center; gap:11px;"><span class="ring"></span><span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span></div>
+        <div style="display:flex; align-items:center; gap:11px;"><span class="ring"></span><span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span></div>
+        <div style="display:flex; align-items:center; gap:11px;"><span class="ring"></span><span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span></div>
+      </div>
+
+      <div style="height:20px;"></div>
+      <div class="lbl">f l o w</div>
+      <div style="height:8px;"></div>
+
+      <div style="flex:1; position:relative; display:flex; flex-direction:column; min-height:0;">
+        <div style="position:absolute; left:32px; top:12px; bottom:12px; width:1px; background:#EAE4DB;"></div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">6a</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">8a</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">10a</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">12p</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">2p</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">4p</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">6p</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">8p</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+        <div style="flex:1; display:flex; align-items:center; gap:10px;">
+          <span style="width:24px; text-align:right; font-size:12px; color:#A79E92;">10p</span>
+          <span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%; background:#FAF8F5; flex:none;"></span>
+          <span style="flex:1; border-bottom:1px dotted #DCD5CB; height:0;"></span>
+        </div>
+      </div>
+    </div>
+
+    <div style="width:186px; display:flex; flex-direction:column; justify-content:space-between;">
+
+      <div>
+        <div class="lbl">w a t e r</div>
+        <div style="height:11px;"></div>
+        <div style="display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:9px;">
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+          <svg width="20" height="25" viewBox="0 0 20 25" fill="none">
+              <path d="M10 2.5C10 2.5 17 11 17 16.2A7 7 0 0 1 3 16.2C3 11 10 2.5 10 2.5Z"
+                    stroke="#C3BAAD" stroke-width="1.1" stroke-linejoin="round"/>
+            </svg>
+        </div>
+      </div>
+
+      <div>
+        <div class="lbl">e n e r g y</div>
+        <div style="height:4px;"></div>
+        <svg width="186" height="74" viewBox="0 0 186 74" fill="none">
+          <path d="M18 62 A 75 75 0 0 1 168 62" stroke="#D6CFC4" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M18 62 L 13 62 M32.5 33.5 L 28.9 30 M93 21 L 93 16 M153.5 33.5 L 157.1 30 M168 62 L 173 62"
+                stroke="#C3BAAD" stroke-width="1.1" stroke-linecap="round"/>
+          <circle cx="93" cy="62" r="3.4" fill="none" stroke="#A79E92" stroke-width="1.1"/>
+          <text x="13" y="72" font-family="Jost, sans-serif" font-size="12" fill="#A79E92" letter-spacing="0.1em">low</text>
+          <text x="143" y="72" font-family="Jost, sans-serif" font-size="12" fill="#A79E92" letter-spacing="0.1em">bright</text>
+        </svg>
+      </div>
+
+      <div>
+        <div class="lbl">m o o d</div>
+        <div style="height:11px;"></div>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C3BAAD" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.6"/><path d="M12 2.6v2.4M12 19v2.4M2.6 12h2.4M19 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C3BAAD" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17h10.2a3.8 3.8 0 0 0 .3-7.6 5.6 5.6 0 0 0-10.7 1.2A3.2 3.2 0 0 0 6.5 17Z"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C3BAAD" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6.8 13.5h10a3.5 3.5 0 0 0 .3-7 5.2 5.2 0 0 0-9.9 1.1 3 3 0 0 0-.4 5.9Z"/><path d="M9 17.2l-1 2.6M13 17.2l-1 2.6M17 17.2l-1 2.6"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C3BAAD" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19.6 14.6A8 8 0 0 1 9.4 4.4a8 8 0 1 0 10.2 10.2Z"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C3BAAD" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-7.2 4.6-12 14-12 0 8.6-5.2 12.4-14 12Z"/><path d="M5 19c2.6-3.8 5.6-6.4 9.4-8"/></svg>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <div style="display:flex; align-items:center; gap:11px;"><span class="ring"></span><span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">moved my body</span></div>
+        <div style="display:flex; align-items:center; gap:11px;"><span class="ring"></span><span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">went outside</span></div>
+        <div style="display:flex; align-items:center; gap:11px;"><span class="ring"></span><span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">screen-free hour</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div style="height:15px;"></div>
+
+  <div style="height:146px; display:flex; flex-direction:column;">
+    <div style="display:flex; align-items:baseline; justify-content:space-between;">
+      <span class="lbl">w i n d &nbsp;d o w n</span>
+      <span class="ser" style="font-size:15px;">what softened today?</span>
+    </div>
+    <div style="height:9px;"></div>
+    <div style="flex:1; background-color:#F6F3EF;
+                background-image:radial-gradient(#D9D2C7 1px, transparent 1.2px);
+                background-size:15px 15px; background-position:7px 7px;"></div>
+  </div>
+
+  <div style="height:10px;"></div>
+  <div class="ser" style="font-size:15px; text-align:right;">nothing to catch up on. only today.</div>
+</div>
+</x-dc>
+
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#D9A6A0","options":["#D9A6A0","#A9BCA1","#9BAAC4","#E3B48A"],"section":"Theme"},"$preview":{"width":559,"height":794}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#D9A6A0',
+    };
+  }
+}
+</script>
+</body>
+</html>

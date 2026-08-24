@@ -1,0 +1,263 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&display=swap">
+  <style>
+    body { margin:0; background:#FAF8F5; color:#2D2D2D;
+           font-family:'Jost','Century Gothic','Avenir Next',sans-serif; }
+    a { color:#8C6F63; } a:hover { color:#6F5549; }
+    svg { display:block; }
+    .lbl { font-size:12px; letter-spacing:.34em; color:#8C8579; }
+    .ser { font-family:'Cormorant Garamond',Garamond,Georgia,serif; font-style:italic; color:#9A9186; }
+    .ttl { font-size:15px; letter-spacing:.42em; color:#2D2D2D; }
+    .mo  { width:19px; height:19px; display:flex; align-items:center; justify-content:center;
+           font-size:12px; letter-spacing:.06em; color:#A79E92; }
+    .dash { flex:1; border-bottom:1px solid #E2DCD3; height:0; }
+    .ring { width:13px; height:13px; border:1px solid #C3BAAD; border-radius:50%; flex:none; }
+  </style>
+</helmet>
+
+<div style="width:559px; height:794px; box-sizing:border-box; padding:30px; background:#FAF8F5; display:flex; flex-direction:column;">
+
+  <div style="display:flex; align-items:center; justify-content:space-between;">
+    <div style="display:flex; gap:5px; align-items:center;">
+      <span class="mo">J</span>
+      <span class="mo">F</span>
+      <span class="mo">M</span>
+      <span class="mo">A</span>
+      <span class="mo">M</span>
+      <span class="mo">J</span>
+      <span class="mo">J</span>
+      <span class="mo" style="border:1px solid {{accent}}; border-radius:50%; color:#2D2D2D;">A</span>
+      <span class="mo">S</span>
+      <span class="mo">O</span>
+      <span class="mo">N</span>
+      <span class="mo">D</span>
+    </div>
+    <div style="display:flex; align-items:baseline; gap:8px; width:150px;">
+      <span class="lbl">week</span><span class="dash"></span>
+    </div>
+  </div>
+
+  <div style="height:9px;"></div>
+
+  <div style="display:flex; align-items:baseline; gap:14px;">
+    <div style="display:flex; align-items:baseline; gap:8px; flex:1;">
+      <span class="lbl">from</span><span class="dash"></span>
+    </div>
+    <div style="display:flex; align-items:baseline; gap:8px; flex:1;">
+      <span class="lbl">to</span><span class="dash"></span>
+    </div>
+  </div>
+
+  <hr style="border:0; border-top:1px solid #E2DCD3; margin:13px 0;">
+
+  <div style="display:flex; align-items:baseline; justify-content:space-between;">
+    <div class="ttl">w e e k l y &nbsp;r h y t h m</div>
+    <div class="ser" style="font-size:16px;">rhythm, not streaks</div>
+  </div>
+
+  <div style="height:17px;"></div>
+
+  <div style="display:grid; grid-template-columns:98px repeat(7, minmax(0, 1fr));
+              border-top:1px solid #DCD5CB; border-left:1px solid #E8E2D9;">
+        <div style="border-bottom:1px solid #DCD5CB;"></div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">M</div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">T</div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">W</div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">T</div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">F</div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">S</div>
+        <div style="border-bottom:1px solid #DCD5CB; display:flex; align-items:flex-end; justify-content:center;
+             font-size:12px; letter-spacing:.1em; color:#8C8579; padding-bottom:7px;">S</div>
+        <div style="height:44px; border-bottom:1px solid #E8E2D9; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.14em; color:#8C8579;">wake</div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="height:44px; border-bottom:1px solid #E8E2D9; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.14em; color:#8C8579;">bedtime</div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="height:44px; border-bottom:1px solid #E8E2D9; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.14em; color:#8C8579;">sleep hrs</div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"></div>
+        <div style="height:44px; border-bottom:1px solid #E8E2D9; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.14em; color:#8C8579;">energy</div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:flex; gap:7px; font-size:12px; color:#BCB3A6;"><span>+</span><span>=</span><span>&minus;</span></div></div>
+        <div style="height:44px; border-bottom:1px solid #E8E2D9; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.14em; color:#8C8579;">water</div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:5px;"><span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span>
+<span style="width:7px; height:7px; border:1px solid #C3BAAD; border-radius:50%;"></span></div></div>
+        <div style="height:44px; border-bottom:1px solid #E8E2D9; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.14em; color:#8C8579;">movement</div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+        <div style="border-right:1px solid #E8E2D9; border-bottom:1px solid #E8E2D9; display:flex; align-items:center; justify-content:center;"><span style="width:32px; height:13px; border:1px solid #D3CBBE; border-radius:7px;"></span></div>
+  </div>
+
+  <div style="height:22px;"></div>
+
+  <div style="display:flex; align-items:baseline; justify-content:space-between;">
+    <span class="lbl">s t e p s</span>
+    <span class="ser" style="font-size:15px;">shade what you walked</span>
+  </div>
+  <div style="height:10px;"></div>
+  <div style="display:grid; grid-template-columns:98px repeat(7, minmax(0, 1fr)); row-gap:5px;">
+        <div style="height:17px; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.08em; color:#8C8579;">10k +</div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="height:17px; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.08em; color:#8C8579;">8k</div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="height:17px; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.08em; color:#8C8579;">6k</div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="height:17px; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.08em; color:#8C8579;">4k</div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="height:17px; padding-right:14px; display:flex; align-items:center; justify-content:flex-end;
+             font-size:12px; letter-spacing:.08em; color:#8C8579;">under 2k</div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+        <div style="display:flex; align-items:center; justify-content:center;"><span style="width:17px; height:17px; border:1px solid #D3CBBE;"></span></div>
+  </div>
+
+  <div style="height:22px;"></div>
+
+  <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:20px;">
+    <div style="background:#F2EFEB; padding:13px 15px;">
+      <div class="ser" style="font-size:16px; color:#8C6F63;">a treat to look forward to</div>
+      <div style="height:13px;"></div>
+      <div class="dash" style="margin-bottom:14px;"></div>
+      <div class="dash"></div>
+    </div>
+    <div style="background:#F2EFEB; padding:13px 15px;">
+      <div class="ser" style="font-size:16px; color:#8C6F63;">one ritual for the soul</div>
+      <div style="height:13px;"></div>
+      <div class="dash" style="margin-bottom:14px;"></div>
+      <div class="dash"></div>
+    </div>
+  </div>
+
+  <div style="flex:1;"></div>
+  <div class="ser" style="font-size:15px; text-align:right;">a week is allowed to be uneven.</div>
+</div>
+</x-dc>
+
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#A9BCA1","options":["#D9A6A0","#A9BCA1","#9BAAC4","#E3B48A"],"section":"Theme"},"$preview":{"width":559,"height":794}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#A9BCA1',
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&display=swap">
+  <style>
+    body { margin:0; background:#FAF8F5; color:#2D2D2D;
+           font-family:'Jost','Century Gothic','Avenir Next',sans-serif; }
+    a { color:#8C6F63; } a:hover { color:#6F5549; }
+    svg { display:block; }
+    .lbl { font-size:12px; letter-spacing:.34em; color:#8C8579; }
+    .ser { font-family:'Cormorant Garamond',Garamond,Georgia,serif; font-style:italic; color:#9A9186; }
+    .ttl { font-size:15px; letter-spacing:.42em; color:#2D2D2D; }
+    .mo  { width:19px; height:19px; display:flex; align-items:center; justify-content:center;
+           font-size:12px; letter-spacing:.06em; color:#A79E92; }
+    .dash { flex:1; border-bottom:1px solid #E2DCD3; height:0; }
+    .ring { width:13px; height:13px; border:1px solid #C3BAAD; border-radius:50%; flex:none; }
+  </style>
+</helmet>
+
+<div style="width:559px; height:794px; box-sizing:border-box; padding:30px; background:#FAF8F5; display:flex; flex-direction:column;">
+
+  <div style="display:flex; align-items:center; justify-content:space-between;">
+    <div style="display:flex; gap:5px; align-items:center;">
+      <span class="mo">J</span>
+      <span class="mo">F</span>
+      <span class="mo">M</span>
+      <span class="mo">A</span>
+      <span class="mo">M</span>
+      <span class="mo">J</span>
+      <span class="mo">J</span>
+      <span class="mo" style="border:1px solid {{accent}}; border-radius:50%; color:#2D2D2D;">A</span>
+      <span class="mo">S</span>
+      <span class="mo">O</span>
+      <span class="mo">N</span>
+      <span class="mo">D</span>
+    </div>
+    <div style="display:flex; align-items:baseline; gap:8px; width:150px;">
+      <span class="lbl">year</span><span class="dash"></span>
+    </div>
+  </div>
+
+  <hr style="border:0; border-top:1px solid #E2DCD3; margin:13px 0;">
+
+  <div style="display:flex; align-items:baseline; justify-content:space-between;">
+    <div class="ttl">m o o d &nbsp;t r a c k e r</div>
+    <div class="ser" style="font-size:16px;">fill in thirty-one days</div>
+  </div>
+
+  <div style="height:20px;"></div>
+
+  <div style="display:grid; grid-template-columns:repeat(7, minmax(0, 1fr)); row-gap:15px;">
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">1</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">2</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">3</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">4</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">5</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">6</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">7</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">8</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">9</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">10</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">11</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">12</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">13</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">14</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">15</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">16</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">17</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">18</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">19</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">20</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">21</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">22</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">23</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">24</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">25</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">26</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">27</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">28</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">29</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">30</span>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:5px;">
+        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#B5AC9F"
+             stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M25.5 12.5c3.4-2.8-3.4-5 0-7.8"/>
+          <path d="M8.5 17h27l-2.4 11.6a7 7 0 0 1-6.9 5.6h-8.4a7 7 0 0 1-6.9-5.6Z"/>
+          <path d="M35.6 20a7 7 0 0 1 0 10"/>
+          <path d="M6.5 38.2q15.5 3.6 31 0"/>
+        </svg>
+        <span style="font-size:12px; letter-spacing:.06em; color:#A79E92;">31</span>
+      </div>
+  </div>
+
+  <div style="height:26px;"></div>
+
+  <div class="lbl">t h e &nbsp;k e y</div>
+  <div style="height:13px;"></div>
+  <div style="display:flex; justify-content:space-between; align-items:center;">
+    <div style="display:flex; align-items:center; gap:7px;">
+      <span style="width:11px; height:11px; border-radius:50%; background:#9BAAC4;"></span>
+      <span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">calm</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:7px;">
+      <span style="width:11px; height:11px; border-radius:50%; background:#E5CE94;"></span>
+      <span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">bright</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:7px;">
+      <span style="width:11px; height:11px; border-radius:50%; background:#D9A6A0;"></span>
+      <span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">tender</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:7px;">
+      <span style="width:11px; height:11px; border-radius:50%; background:#B8AEC9;"></span>
+      <span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">tired</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:7px;">
+      <span style="width:11px; height:11px; border-radius:50%; background:#E3B48A;"></span>
+      <span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">restless</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:7px;">
+      <span style="width:11px; height:11px; border-radius:50%; background:#A9BCA1;"></span>
+      <span style="font-size:12px; letter-spacing:.1em; color:#8C8579;">joyful</span>
+    </div>
+  </div>
+
+  <div style="height:26px;"></div>
+  <div>
+    <div class="ser" style="font-size:16px; color:#8C6F63;">what this month mostly felt like</div>
+    <div style="height:16px;"></div>
+    <div class="dash" style="margin-bottom:26px;"></div>
+    <div class="dash" style="margin-bottom:26px;"></div>
+    <div class="dash"></div>
+  </div>
+
+  <div style="flex:1;"></div>
+  <div class="ser" style="font-size:15px; text-align:right;">every colour is allowed here.</div>
+</div>
+</x-dc>
+
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#D9A6A0","options":["#D9A6A0","#A9BCA1","#9BAAC4","#E3B48A"],"section":"Theme"},"$preview":{"width":559,"height":794}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#D9A6A0',
+    };
+  }
+}
+</script>
+</body>
+</html>
