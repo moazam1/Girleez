@@ -1,0 +1,1013 @@
+<title>The Beginner's Jewelry Bench</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:SOFT,WONK,opsz,wght@0..100,0..1,9..144,300..900&family=Karla:wght@400;500;700&display=swap">
+<style>
+:root{
+  /* palette named for the materials on the bench */
+  --rose:#FF4E88;
+  --turquoise:#12B5A8;
+  --brass:#FFB020;
+  --amethyst:#7A4BE0;
+
+  --paper:#FFF8F3;
+  --surface:#FFFFFF;
+  --surface-2:#FFF1EC;
+  --ink:#2C1B3A;
+  --ink-soft:#6E5A80;
+  --line:#F0DCE4;
+  --line-strong:#E2C6D3;
+
+  --steel:#D7CEE0;
+  --steel-dark:#A695B8;
+  --wire:#C89A3C;
+
+  --danger:#E03A5C;
+  --good:#0E9E6E;
+
+  --shadow:0 10px 30px -18px rgba(44,27,58,.45);
+  --sp:clamp(1rem,3vw,1.6rem);
+  --spine:min(100% - 2.4rem, 68ch);
+  --band:min(100% - 2.4rem, 1120px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --rose:#FF7FAB; --turquoise:#3ED9CA; --brass:#FFC759; --amethyst:#A98BFF;
+    --paper:#1A1024; --surface:#241733; --surface-2:#2E1E40;
+    --ink:#F8EEF6; --ink-soft:#C2AAD2; --line:#3B2A4E; --line-strong:#4E3865;
+    --steel:#5B4A70; --steel-dark:#8B76A6; --wire:#E0B25C;
+    --danger:#FF7A93; --good:#4CD3A5;
+    --shadow:0 12px 34px -18px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --rose:#FF7FAB; --turquoise:#3ED9CA; --brass:#FFC759; --amethyst:#A98BFF;
+  --paper:#1A1024; --surface:#241733; --surface-2:#2E1E40;
+  --ink:#F8EEF6; --ink-soft:#C2AAD2; --line:#3B2A4E; --line-strong:#4E3865;
+  --steel:#5B4A70; --steel-dark:#8B76A6; --wire:#E0B25C;
+  --danger:#FF7A93; --good:#4CD3A5;
+  --shadow:0 12px 34px -18px rgba(0,0,0,.7);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Karla,"Helvetica Neue",Arial,sans-serif;
+  font-size:clamp(1rem,.96rem + .2vw,1.09rem);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{
+  font-family:Fraunces,Georgia,"Times New Roman",serif;
+  font-variation-settings:"SOFT" 60,"WONK" 1,"opsz" 72;
+  line-height:1.06;
+  text-wrap:balance;
+  margin:0;
+}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amethyst);outline-offset:3px;border-radius:4px}
+
+.spine{width:var(--spine);margin-inline:auto}
+.band{width:var(--band);margin-inline:auto}
+.stack{display:flex;flex-direction:column;gap:1.05rem}
+.stack-lg{display:flex;flex-direction:column;gap:2rem}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(120% 90% at 12% 0%, color-mix(in srgb,var(--rose) 16%,transparent) 0%, transparent 60%),
+    radial-gradient(90% 80% at 92% 12%, color-mix(in srgb,var(--turquoise) 18%,transparent) 0%, transparent 62%),
+    var(--paper);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,6vw,3.6rem) 0 clamp(1.6rem,4vw,2.4rem);
+}
+.hero-grid{display:grid;gap:clamp(1.4rem,4vw,2.6rem);grid-template-columns:1fr;align-items:center}
+@media (min-width:820px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.eyebrow{
+  font-family:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);
+}
+h1{font-size:clamp(2.6rem,7.5vw,4.5rem);font-weight:900;font-variation-settings:"SOFT" 80,"WONK" 1,"opsz" 144;letter-spacing:-.015em}
+h1 em{font-style:normal;color:var(--rose)}
+.deck{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);color:var(--ink-soft);max-width:46ch}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.5rem}
+.fact{
+  font-family:"DM Mono",monospace;font-size:.76rem;letter-spacing:.04em;
+  padding:.38rem .7rem;border-radius:999px;border:1px solid var(--line-strong);
+  background:var(--surface);color:var(--ink-soft);
+}
+
+/* ---------- nav ---------- */
+nav.toc{
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--paper) 88%,transparent);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.toc-inner{display:flex;gap:.4rem;overflow-x:auto;padding:.6rem 0;scrollbar-width:thin}
+.toc a{
+  flex:0 0 auto;text-decoration:none;font-size:.85rem;font-weight:700;
+  padding:.35rem .8rem;border-radius:999px;color:var(--ink-soft);white-space:nowrap;
+}
+.toc a:hover{background:var(--surface-2);color:var(--ink)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,6vw,4rem) 0;scroll-margin-top:4rem}
+section + section{border-top:1px solid var(--line)}
+.chip{
+  display:inline-flex;align-self:flex-start;align-items:center;gap:.5rem;
+  font-family:"DM Mono",monospace;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:.32rem .75rem;border-radius:999px;color:#2C1B3A;font-weight:500;
+}
+.chip.rose{background:var(--rose)}
+.chip.turq{background:var(--turquoise)}
+.chip.brass{background:var(--brass)}
+.chip.amethyst{background:var(--amethyst);color:#fff}
+h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;margin-top:.7rem}
+h3{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:600}
+h4{font-size:1.02rem;font-weight:600;font-variation-settings:"SOFT" 40,"WONK" 0,"opsz" 20}
+.lede{font-size:1.08rem;color:var(--ink-soft)}
+strong{font-weight:700;color:var(--ink)}
+.u{font-family:"DM Mono",monospace;font-size:.92em;font-variant-numeric:tabular-nums}
+
+/* ---------- safety ---------- */
+.styles{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:700px){.styles{grid-template-columns:repeat(3,1fr)}}
+.style-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:20px;
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.style-card svg{width:100%;height:96px}
+.style-card h4{font-size:1.15rem}
+.style-card .meta{font-family:"DM Mono",monospace;font-size:.74rem;color:var(--ink-soft);letter-spacing:.06em}
+
+.safety{
+  background:var(--surface);border:2px solid var(--rose);border-radius:22px;
+  padding:clamp(1.1rem,3vw,1.7rem);display:flex;flex-direction:column;gap:.9rem;
+}
+.safety ul{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.6rem}
+.safety li::marker{color:var(--rose)}
+
+/* ---------- toolkit ---------- */
+.tools{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media (min-width:820px){.tools{grid-template-columns:repeat(4,1fr)}}
+.tool{
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:1rem;display:flex;flex-direction:column;gap:.55rem;text-align:center;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.tool:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tool svg{width:100%;height:120px}
+.tool h4{font-size:1rem}
+.tool p{font-size:.9rem;color:var(--ink-soft);line-height:1.5}
+.tool .job{font-family:"DM Mono",monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.tool.round .job{color:var(--rose)}
+.tool.chain .job{color:var(--turquoise)}
+.tool.flat .job{color:var(--amethyst)}
+.tool.cut .job{color:var(--brass)}
+
+.findings{display:grid;gap:.9rem;grid-template-columns:repeat(2,1fr)}
+@media (min-width:640px){.findings{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:900px){.findings{grid-template-columns:repeat(6,1fr)}}
+.finding{display:flex;flex-direction:column;align-items:center;gap:.4rem;text-align:center}
+.finding svg{width:100%;height:74px}
+.finding b{font-size:.9rem}
+.finding span{font-size:.8rem;color:var(--ink-soft);line-height:1.45}
+
+.gauge-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.gauge-table th,.gauge-table td{padding:.6rem .7rem;text-align:left;border-bottom:1px solid var(--line)}
+.gauge-table th{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.gauge-table td:nth-child(2),.gauge-table td:nth-child(3){font-family:"DM Mono",monospace;font-variant-numeric:tabular-nums}
+.table-scroll{overflow-x:auto}
+
+/* ---------- techniques ---------- */
+.technique{display:grid;gap:1.4rem;grid-template-columns:1fr;align-items:start}
+@media (min-width:900px){
+  .technique{grid-template-columns:1fr 1fr;gap:2.2rem}
+  .technique .frames{position:sticky;top:4.4rem}
+}
+.frames{
+  background:var(--surface);border:1px solid var(--line);border-radius:20px;
+  padding:1rem;box-shadow:var(--shadow);
+}
+.frames svg{width:100%;height:auto;display:block}
+.frames figcaption{
+  margin-top:.6rem;font-family:"DM Mono",monospace;font-size:.72rem;color:var(--ink-soft);
+  letter-spacing:.05em;line-height:1.5;
+}
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:step;display:flex;flex-direction:column;gap:.85rem}
+ol.steps li{counter-increment:step;padding-left:2.6rem;position:relative}
+ol.steps li::before{
+  content:counter(step);position:absolute;left:0;top:.05rem;
+  width:1.85rem;height:1.85rem;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--amethyst);color:#fff;
+  font-family:"DM Mono",monospace;font-size:.85rem;font-weight:500;
+}
+.callout{
+  border-left:4px solid var(--brass);background:var(--surface-2);
+  padding:.85rem 1rem;border-radius:0 12px 12px 0;font-size:.95rem;
+}
+.callout b{color:var(--ink)}
+
+/* ---------- projects ---------- */
+.project{
+  background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;
+}
+.project-head{display:grid;gap:1rem;grid-template-columns:1fr;align-items:center;padding:1.3rem}
+@media (min-width:760px){.project-head{grid-template-columns:1fr 200px}}
+.project-head svg{width:100%;height:150px}
+.project.a .project-head{background:color-mix(in srgb,var(--rose) 14%,var(--surface))}
+.project.b .project-head{background:color-mix(in srgb,var(--turquoise) 15%,var(--surface))}
+.project.c .project-head{background:color-mix(in srgb,var(--brass) 16%,var(--surface))}
+.project-body{padding:1.3rem;display:flex;flex-direction:column;gap:1.2rem}
+.kit{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:640px){.kit{grid-template-columns:1fr 1fr}}
+.kit h4{margin-bottom:.4rem}
+.kit ul{margin:0;padding-left:1.05rem;display:flex;flex-direction:column;gap:.3rem;font-size:.94rem}
+.kit li::marker{color:var(--turquoise)}
+.difficulty{display:flex;align-items:center;gap:.45rem;font-family:"DM Mono",monospace;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--line-strong)}
+.dot.on{background:var(--rose)}
+
+/* ---------- troubleshooting ---------- */
+.fixes{display:flex;flex-direction:column;gap:.1rem}
+.fix{
+  display:grid;gap:.3rem 1.2rem;grid-template-columns:1fr;
+  padding:1rem 0;border-bottom:1px solid var(--line);
+}
+@media (min-width:760px){.fix{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}}
+.fix .problem,.fix .answer{position:relative;padding-left:1.6rem}
+.fix .problem::before,.fix .answer::before{position:absolute;left:0;top:0;font-size:.9rem}
+.fix .problem{font-weight:700}
+.fix .problem::before{content:"✕";color:var(--danger)}
+.fix .answer{color:var(--ink-soft);font-size:.95rem}
+.fix .answer::before{content:"✓";color:var(--good);font-weight:700}
+.tips{display:grid;gap:.9rem;grid-template-columns:1fr}
+@media (min-width:760px){.tips{grid-template-columns:repeat(2,1fr)}}
+.tip{background:var(--surface-2);border-radius:16px;padding:1rem 1.1rem;font-size:.95rem}
+.tip b{display:block;margin-bottom:.25rem}
+
+footer{
+  background:var(--surface);border-top:1px solid var(--line);
+  padding:2.4rem 0;text-align:center;color:var(--ink-soft);font-size:.92rem;
+}
+footer p + p{margin-top:.4rem}
+.bead-float{animation:bob 5s ease-in-out infinite}
+.bead-float:nth-of-type(2n){animation-delay:-1.6s}
+.bead-float:nth-of-type(3n){animation-delay:-3.1s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+
+<header class="hero">
+  <div class="band hero-grid">
+    <div class="stack">
+      <p class="eyebrow">A beginner's manual · no experience needed</p>
+      <h1>Make your first <em>real</em> piece of jewelry today</h1>
+      <p class="deck">Five hand tools, a handful of findings, and four techniques. Learn them in order and you can build almost any beaded or wired design you have ever admired in a shop window.</p>
+      <div class="hero-facts">
+        <span class="fact">4 core techniques</span>
+        <span class="fact">3 practice projects</span>
+        <span class="fact">Under $60 of tools</span>
+        <span class="fact">First piece in ~30 min</span>
+      </div>
+    </div>
+    <svg viewBox="0 0 320 150" role="img" aria-label="A strand of colourful beads curving between two clasp ends">
+      <path d="M20,110 Q160,20 300,110" fill="none" stroke="var(--wire)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle class="bead-float" cx="48" cy="93.8" r="11" fill="var(--rose)"/>
+      <rect class="bead-float" x="66" y="71.2" width="20" height="20" rx="6" fill="var(--turquoise)"/>
+      <circle class="bead-float" cx="104" cy="72.2" r="9" fill="var(--brass)"/>
+      <path class="bead-float" d="M132,54.8 L143,66.8 L132,78.8 L121,66.8 Z" fill="var(--amethyst)"/>
+      <circle class="bead-float" cx="160" cy="65" r="14" fill="var(--rose)"/>
+      <path class="bead-float" d="M188,54.8 L199,66.8 L188,78.8 L177,66.8 Z" fill="var(--turquoise)"/>
+      <circle class="bead-float" cx="216" cy="72.2" r="9" fill="var(--brass)"/>
+      <rect class="bead-float" x="234" y="71.2" width="20" height="20" rx="6" fill="var(--amethyst)"/>
+      <circle class="bead-float" cx="272" cy="93.8" r="11" fill="var(--rose)"/>
+      <circle cx="20" cy="110" r="8" fill="none" stroke="var(--steel-dark)" stroke-width="3.5"/>
+      <path d="M292,100 a10,13 0 1,1 16,10 a10,13 0 1,1 -16,-10 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5"/>
+      <path d="M40,34 Q41.5,41.5 48,43 Q41.5,44.5 40,52 Q38.5,44.5 32,43 Q38.5,41.5 40,34 Z" fill="var(--amethyst)"/>
+      <path d="M282,42 Q283,47 288,48 Q283,49 282,54 Q281,49 276,48 Q281,47 282,42 Z" fill="var(--brass)"/>
+    </svg>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Manual contents">
+  <div class="band toc-inner">
+    <a href="#start">Start here &amp; stay safe</a>
+    <a href="#toolkit">The starter toolkit</a>
+    <a href="#techniques">Module 1 · Techniques</a>
+    <a href="#projects">Module 2 · Projects</a>
+    <a href="#fixes">Troubleshooting</a>
+  </div>
+</nav>
+
+<main>
+<section id="start">
+  <div class="band stack-lg">
+    <div class="stack">
+      <span class="chip rose">Chapter one</span>
+      <h2>Pick a lane, then protect your hands and eyes</h2>
+      <p class="lede">Jewelry making is not one craft — it is three, and they need very different budgets. Almost every beginner should start in the first two columns. The third one is wonderful, and it can wait.</p>
+    </div>
+
+    <div class="styles">
+      <div class="style-card">
+        <svg viewBox="0 0 160 90" role="img" aria-label="Beads threaded onto a strand">
+          <path d="M8,45 H152" stroke="var(--wire)" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <circle cx="30" cy="45" r="13" fill="var(--rose)"/>
+          <circle cx="60" cy="45" r="10" fill="var(--turquoise)"/>
+          <circle cx="86" cy="45" r="14" fill="var(--brass)"/>
+          <circle cx="114" cy="45" r="10" fill="var(--amethyst)"/>
+          <circle cx="140" cy="45" r="8" fill="var(--rose)"/>
+        </svg>
+        <h4>Beaded</h4>
+        <p class="meta">Cost to start: low · Skill: gentle</p>
+        <p>You thread beads onto cord, wire or elastic and finish the ends with a clasp or a knot. <strong>This is where everybody should begin</strong> — the vocabulary you learn here carries into everything else.</p>
+      </div>
+      <div class="style-card">
+        <svg viewBox="0 0 160 90" role="img" aria-label="A stone held in a wire wrap with a loop on top">
+          <path d="M80,10 a11,11 0 1,1 -0.1,0" fill="none" stroke="var(--wire)" stroke-width="4"/>
+          <path d="M80,32 L58,52 L70,80 L90,80 L102,52 Z" fill="var(--turquoise)"/>
+          <path d="M56,48 Q80,60 104,48" fill="none" stroke="var(--wire)" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M60,62 Q80,74 100,62" fill="none" stroke="var(--wire)" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M80,32 L80,80" stroke="var(--wire)" stroke-width="2" opacity=".55"/>
+        </svg>
+        <h4>Wire-wrapped</h4>
+        <p class="meta">Cost to start: low · Skill: patient</p>
+        <p>Wire becomes the structure: loops, coils and cages that hold beads and stones with no glue and no heat. <strong>Three pliers and a spool of wire</strong> is genuinely all you need.</p>
+      </div>
+      <div class="style-card">
+        <svg viewBox="0 0 160 90" role="img" aria-label="A hammer beside a stamped metal disc">
+          <rect x="26" y="18" width="46" height="18" rx="4" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5"/>
+          <path d="M49,36 L49,76" stroke="var(--wire)" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="112" cy="52" r="24" fill="var(--brass)"/>
+          <path d="M112,40 Q114,50 124,52 Q114,54 112,64 Q110,54 100,52 Q110,50 112,40 Z" fill="var(--paper)"/>
+        </svg>
+        <h4>Metalsmithing &amp; clay</h4>
+        <p class="meta">Cost to start: high · Skill: later</p>
+        <p>Sawing, filing, soldering, kiln-firing metal clay. Beautiful, and it needs <strong>a torch, a fireproof bench and real ventilation</strong>. Come back to it once loops feel automatic.</p>
+      </div>
+    </div>
+
+    <div class="safety">
+      <h3>Six safety rules that never change</h3>
+      <ul>
+        <li><strong>Wear eye protection every single time you cut wire.</strong> A trimmed wire end leaves at maybe 30 mph and it aims itself. Cup your free hand over the offcut as you cut, or cut inside a plastic tub.</li>
+        <li><strong>Point cut ends away from your face and away from other people.</strong> Never cut wire across a table someone else is sitting at.</li>
+        <li><strong>Ventilate for anything with a smell.</strong> Jewelry glues (E6000, GS-Hypo Cement), liver of sulphur, and any soldering want an open window and moving air — not a closed craft room.</li>
+        <li><strong>File every cut end you will wear.</strong> Run a fingertip over ear wires and clasp ends before you call a piece finished. If it catches on your skin, it will catch on their neck.</li>
+        <li><strong>Set up your bench before you start.</strong> A bead mat (or a folded towel) stops runaway beads, good raking light shows you your loops, and a tray keeps sharp offcuts off the floor where bare feet and pets go.</li>
+        <li><strong>Keep findings and small beads away from small children and animals.</strong> Crimp beads and jump rings are exactly swallowing-sized.</li>
+      </ul>
+      <p class="callout"><b>One habit worth building on day one:</b> sweep your wire offcuts into a lidded tin as you go. It keeps your bench safe, and after a year the tin is worth real money in scrap silver.</p>
+    </div>
+  </div>
+</section>
+
+<section id="toolkit">
+  <div class="band stack-lg">
+    <div class="stack">
+      <span class="chip turq">Chapter two</span>
+      <h2>The starter toolkit, and what each thing is actually for</h2>
+      <p class="lede">Four pliers do 95% of the work. Buy them with <strong>box joints and smooth, unserrated jaws</strong> — serrated jaws chew visible tooth marks into every wire you touch, and you cannot polish those out.</p>
+    </div>
+
+    <div class="tools">
+      <div class="tool round">
+        <svg viewBox="0 0 120 130" role="img" aria-label="Round-nose pliers with two cone-shaped jaws">
+          <path d="M60,66 L30,122" stroke="var(--rose)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,66 L90,122" stroke="var(--rose)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L45,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L75,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M43,62 L55,62 L51,18 L47,18 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M77,62 L65,62 L69,18 L73,18 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5" stroke-linejoin="round"/>
+          <circle cx="60" cy="64" r="7" fill="var(--steel-dark)"/>
+        </svg>
+        <p class="job">Curves</p>
+        <h4>Round-nose pliers</h4>
+        <p>Two smooth cones. The <strong>only</strong> tool that makes round loops. Mark your favourite spot on the cone with a permanent marker so every loop comes out the same size.</p>
+      </div>
+      <div class="tool chain">
+        <svg viewBox="0 0 120 130" role="img" aria-label="Chain-nose pliers with tapered flat-inside jaws">
+          <path d="M60,66 L30,122" stroke="var(--turquoise)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,66 L90,122" stroke="var(--turquoise)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L45,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L75,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M44,62 L58,62 L58,18 L52,18 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M76,62 L62,62 L62,18 L68,18 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5" stroke-linejoin="round"/>
+          <circle cx="60" cy="64" r="7" fill="var(--steel-dark)"/>
+        </svg>
+        <p class="job">Grip &amp; reach</p>
+        <h4>Chain-nose pliers</h4>
+        <p>Tapered jaws, flat on the inside, pointed enough to reach inside a finished loop. Your gripping hand for jump rings and for tucking stray wire ends flat.</p>
+      </div>
+      <div class="tool flat">
+        <svg viewBox="0 0 120 130" role="img" aria-label="Flat-nose pliers with wide parallel jaws">
+          <path d="M60,66 L30,122" stroke="var(--amethyst)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,66 L90,122" stroke="var(--amethyst)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L45,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L75,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <rect x="45" y="18" width="13" height="44" rx="2" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5"/>
+          <rect x="62" y="18" width="13" height="44" rx="2" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5"/>
+          <circle cx="60" cy="64" r="7" fill="var(--steel-dark)"/>
+        </svg>
+        <p class="job">Hold flat</p>
+        <h4>Flat-nose pliers</h4>
+        <p>Wide parallel jaws that hold a lot of wire without twisting it. Pair with chain-nose for jump rings — one plier in each hand — and use them to make crisp right-angle bends.</p>
+      </div>
+      <div class="tool cut">
+        <svg viewBox="0 0 120 130" role="img" aria-label="Flush cutters with angled blades">
+          <path d="M60,66 L30,122" stroke="var(--brass)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,66 L90,122" stroke="var(--brass)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L45,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M60,64 L75,92" stroke="var(--steel)" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <path d="M42,62 L58,62 L60,28 L46,36 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M78,62 L62,62 L60,28 L74,36 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M46,36 L60,28 L74,36" fill="none" stroke="var(--rose)" stroke-width="2.5" stroke-linejoin="round"/>
+          <circle cx="60" cy="64" r="7" fill="var(--steel-dark)"/>
+        </svg>
+        <p class="job">Cut clean</p>
+        <h4>Flush cutters</h4>
+        <p>One face is flat, the other is bevelled. The flat face leaves a <strong>flat, blunt end</strong> — always turn it toward the piece you are keeping, and the pointed end toward the scrap.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <b>Two things flush cutters must never bite:</b> memory wire and steel beading cable. Both are hardened and will put a permanent notch in your blades. Memory wire needs its own dedicated memory-wire shears; beading cable needs cheap craft snips you do not care about.
+    </div>
+
+    <div class="stack">
+      <h3>Findings — the small metal parts that turn beads into jewelry</h3>
+      <p>"Findings" is the trade word for every connector, fastener and pin. Buy a small mixed pack of each in one finish (all silver-tone, or all gold-tone) so your first pieces look intentional.</p>
+    </div>
+
+    <div class="findings">
+      <div class="finding">
+        <svg viewBox="0 0 100 80" role="img" aria-label="An open jump ring">
+          <path d="M62,18 A30,30 0 1 1 38,18" fill="none" stroke="var(--wire)" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+        <b>Jump ring</b>
+        <span>A small split ring that joins any two things. Start with <span class="u">5&nbsp;mm</span>.</span>
+      </div>
+      <div class="finding">
+        <svg viewBox="0 0 100 80" role="img" aria-label="A head pin with a flat pad at the bottom">
+          <path d="M50,8 L50,64" stroke="var(--wire)" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <rect x="41" y="63" width="18" height="6" rx="3" fill="var(--wire)"/>
+        </svg>
+        <b>Head pin</b>
+        <span>A straight wire with a stop at one end. Beads sit on it; you loop the top.</span>
+      </div>
+      <div class="finding">
+        <svg viewBox="0 0 100 80" role="img" aria-label="An eye pin with a loop at the top">
+          <circle cx="50" cy="17" r="9" fill="none" stroke="var(--wire)" stroke-width="5"/>
+          <path d="M50,26 L50,70" stroke="var(--wire)" stroke-width="5" stroke-linecap="round" fill="none"/>
+        </svg>
+        <b>Eye pin</b>
+        <span>A head pin with a ready-made loop, so a bead can connect on both ends.</span>
+      </div>
+      <div class="finding">
+        <svg viewBox="0 0 100 80" role="img" aria-label="A lobster clasp">
+          <circle cx="50" cy="12" r="7" fill="none" stroke="var(--wire)" stroke-width="4"/>
+          <path d="M50,20 c13,0 19,11 19,24 c0,15 -7,30 -19,30 c-12,0 -19,-15 -19,-30 c0,-13 6,-24 19,-24 Z" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M50,28 L50,58" stroke="var(--steel-dark)" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="64" cy="40" r="4" fill="var(--steel-dark)"/>
+        </svg>
+        <b>Lobster clasp</b>
+        <span>The spring fastener. Easier to work one-handed than a spring ring.</span>
+      </div>
+      <div class="finding">
+        <svg viewBox="0 0 100 80" role="img" aria-label="A crimp tube threaded on beading wire">
+          <path d="M8,40 H92" stroke="var(--steel-dark)" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <rect x="34" y="29" width="32" height="22" rx="6" fill="var(--brass)" stroke="var(--wire)" stroke-width="3"/>
+        </svg>
+        <b>Crimp bead / tube</b>
+        <span>A soft metal tube you flatten to lock beading wire onto a clasp.</span>
+      </div>
+      <div class="finding">
+        <svg viewBox="0 0 100 80" role="img" aria-label="A thick 20 gauge wire above a thin 24 gauge wire">
+          <path d="M10,26 H90" stroke="var(--wire)" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <text x="10" y="46" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="11">20 g</text>
+          <path d="M10,62 H90" stroke="var(--wire)" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <text x="10" y="78" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="11">24 g</text>
+        </svg>
+        <b>Wire, by gauge</b>
+        <span>Higher number = thinner wire. Confusing at first, then automatic.</span>
+      </div>
+    </div>
+
+    <div class="stack">
+      <h3>Which wire, and how hard?</h3>
+      <p>Gauge is measured in AWG, and the number runs <strong>backwards</strong>: 16&nbsp;gauge is thick enough to hold a bangle's shape, 28&nbsp;gauge is nearly thread. If you buy one spool to learn on, make it <strong>20&nbsp;gauge half-hard</strong>.</p>
+      <div class="table-scroll">
+        <table class="gauge-table">
+          <thead>
+            <tr><th>Gauge</th><th>Diameter</th><th>Fits bead hole</th><th>What it is for</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>16 g</td><td>1.29 mm</td><td>Large only</td><td>Heavy jump rings, bangles, hand-formed clasps</td></tr>
+            <tr><td>18 g</td><td>1.02 mm</td><td>Most gemstone</td><td>Strong jump rings, ear wires you bend yourself</td></tr>
+            <tr><td>20 g</td><td>0.81 mm</td><td>Nearly all</td><td><strong>The workhorse.</strong> Head pins, wrapped loops, links</td></tr>
+            <tr><td>22 g</td><td>0.64 mm</td><td>All but seed</td><td>Lighter links, wrapping smaller beads</td></tr>
+            <tr><td>24 g</td><td>0.51 mm</td><td>Small-hole</td><td>Decorative binding wraps, coiling, pearls</td></tr>
+            <tr><td>26–28 g</td><td>0.40–0.32 mm</td><td>Seed beads</td><td>Weaving and lacing only — too weak to carry weight</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Hardness matters as much as thickness.</strong> <em>Dead-soft</em> bends with your fingers and is forgiving, but a loop made in it will pull open under weight. <em>Half-hard</em> holds its shape after you bend it — use it for anything structural. <em>Full-hard</em> is springy, ideal for ear wires and clasps, and it fights you everywhere else.</p>
+    </div>
+  </div>
+</section>
+
+<section id="techniques">
+  <div class="band stack-lg">
+    <div class="stack">
+      <span class="chip amethyst">Module one</span>
+      <h2>Four techniques that unlock everything else</h2>
+      <p class="lede">Learn these in order. Buy a spool of cheap copper wire and repeat each one <strong>ten times</strong> before you touch the silver — the tenth loop is always dramatically better than the first, and copper costs pennies.</p>
+    </div>
+
+    <div class="technique">
+      <figure class="frames">
+        <svg viewBox="0 0 440 210" role="img" aria-label="Left: a jump ring opened by twisting one end forward, staying round. Right: a jump ring pulled apart sideways, left distorted.">
+          <circle cx="40" cy="28" r="15" fill="var(--good)"/>
+          <path d="M33,28 l5,6 l10,-13" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="64" y="34" fill="var(--ink)" font-family="Karla, sans-serif" font-size="16" font-weight="700">Twist sideways</text>
+          <path d="M128,49 A40,40 0 1 1 92,49" fill="none" stroke="var(--wire)" stroke-width="9" stroke-linecap="round"/>
+          <path d="M136,44 L156,28" stroke="var(--turquoise)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M156,28 l-9,1 l4,7 z" fill="var(--turquoise)"/>
+          <path d="M84,54 L64,70" stroke="var(--turquoise)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M64,70 l9,-1 l-4,-7 z" fill="var(--turquoise)"/>
+          <text x="110" y="192" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">stays perfectly round</text>
+
+          <circle cx="256" cy="28" r="15" fill="var(--danger)"/>
+          <path d="M250,22 l12,12 M262,22 l-12,12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+          <text x="280" y="34" fill="var(--ink)" font-family="Karla, sans-serif" font-size="16" font-weight="700">Pull apart</text>
+          <path d="M352,55 A38,38 0 1 1 308,55" fill="none" stroke="var(--wire)" stroke-width="9" stroke-linecap="round"/>
+          <path d="M360,50 L386,38" stroke="var(--danger)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M386,38 l-9,-1 l2,8 z" fill="var(--danger)"/>
+          <path d="M300,50 L274,38" stroke="var(--danger)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M274,38 l9,-1 l-2,8 z" fill="var(--danger)"/>
+          <text x="330" y="192" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">never closes flush again</text>
+        </svg>
+        <figcaption>Technique 1 — the single most common beginner mistake, and it is invisible until the ring will not close.</figcaption>
+      </figure>
+      <div class="stack">
+        <h3>Opening and closing a jump ring</h3>
+        <ol class="steps">
+          <li>Hold the ring so the <strong>join sits at the top</strong>, like twelve o'clock.</li>
+          <li>Grip the left side of the ring with your chain-nose pliers and the right side with your flat-nose pliers, each about a quarter-turn away from the join.</li>
+          <li><strong>Twist, do not pull.</strong> Push your right hand away from you and pull your left hand toward you, so the two ends pass each other sideways. The circle itself never changes shape.</li>
+          <li>Thread on whatever the ring needs to hold, while it is open.</li>
+          <li>Reverse the twist to close. Bring the ends slightly <em>past</em> each other, then back, so they spring together under tension.</li>
+          <li>Run a fingernail across the join. If it catches, the ends are not flush — twist a fraction more and try again.</li>
+        </ol>
+        <p class="callout"><b>Why it matters:</b> a ring pulled open sideways becomes an oval, and an oval will not close. Closed properly, you should not be able to see the join at arm's length, and a chain will not shed its charms.</p>
+      </div>
+    </div>
+
+    <div class="technique">
+      <figure class="frames">
+        <svg viewBox="0 0 600 190" role="img" aria-label="Four steps of making a basic wire loop: bend, grip, roll, finished loop">
+          <g>
+            <path d="M60,148 L60,50 L94,50" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--rose)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <path d="M60,64 A14,14 0 0 1 74,50" fill="none" stroke="var(--amethyst)" stroke-width="2" stroke-dasharray="3 3"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">1 · bend 90°</text>
+          </g>
+          <g transform="translate(150,0)">
+            <circle cx="84" cy="44" r="15" fill="var(--steel)" stroke="var(--steel-dark)" stroke-width="2.5"/>
+            <path d="M60,148 L60,50 L100,50" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--turquoise)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">2 · grip at the bend</text>
+          </g>
+          <g transform="translate(300,0)">
+            <path d="M60,148 L60,58 C60,34 96,34 96,58" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--brass)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <path d="M100,44 A26,26 0 0 1 106,66" fill="none" stroke="var(--amethyst)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M106,66 l-6,-6 l8,-2 z" fill="var(--amethyst)"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">3 · roll it over</text>
+          </g>
+          <g transform="translate(450,0)">
+            <path d="M60,148 L60,62" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="46" r="16" fill="none" stroke="var(--wire)" stroke-width="4.5"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--amethyst)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">4 · loop centred</text>
+          </g>
+        </svg>
+        <figcaption>Technique 2 — the basic (or "simple") loop. Fast, tidy, and openable later, which is exactly why it is not strong enough for heavy beads.</figcaption>
+      </figure>
+      <div class="stack">
+        <h3>Making a basic wire loop</h3>
+        <ol class="steps">
+          <li>Slide your bead onto a head pin. Push it down against the pad.</li>
+          <li>Hold the pin so the bead sits snug, and <strong>trim the wire to about <span class="u">10&nbsp;mm</span> above the bead</strong> — roughly the width of your little fingernail.</li>
+          <li>Grip that <span class="u">10&nbsp;mm</span> tail with chain-nose pliers right where it leaves the bead, and bend it to a crisp <strong>90&nbsp;degrees</strong>.</li>
+          <li>Swap to round-nose pliers. Grip the very end of the bent wire, at the spot on the cone that gives the loop size you want.</li>
+          <li><strong>Roll the pliers away from you</strong>, letting the wire wrap over the top of the jaw, until the end meets the bend. Do not move your other hand — let the pliers do the travelling.</li>
+          <li>Check the loop from the side. It should sit <em>centred</em> over the bead like a lollipop, not leaning off to one side. Nudge it straight with chain-nose pliers.</li>
+        </ol>
+        <p class="callout"><b>Sizing trick:</b> draw a line on your round-nose jaws with a permanent marker and always grip at that line. That one mark is the difference between six matching links and six nearly-matching links.</p>
+      </div>
+    </div>
+
+    <div class="technique">
+      <figure class="frames">
+        <svg viewBox="0 0 600 190" role="img" aria-label="Four steps of a wrapped loop: leave a long tail, form the loop, wrap the tail down the stem, trim and tuck">
+          <g>
+            <path d="M60,148 L60,44 L104,44" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--turquoise)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <path d="M60,96 L60,60" stroke="var(--amethyst)" stroke-width="2" stroke-dasharray="4 3"/>
+            <text x="76" y="82" fill="var(--amethyst)" font-family="DM Mono, monospace" font-size="11">3 mm</text>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">1 · bend high</text>
+          </g>
+          <g transform="translate(150,0)">
+            <path d="M60,148 L60,58" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="42" r="16" fill="none" stroke="var(--wire)" stroke-width="4.5"/>
+            <path d="M60,58 L102,72" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--rose)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">2 · form the loop</text>
+          </g>
+          <g transform="translate(300,0)">
+            <path d="M60,148 L60,58" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="42" r="16" fill="none" stroke="var(--wire)" stroke-width="4.5"/>
+            <ellipse cx="60" cy="66" rx="9" ry="4" fill="none" stroke="var(--wire)" stroke-width="3.5"/>
+            <ellipse cx="60" cy="76" rx="9" ry="4" fill="none" stroke="var(--wire)" stroke-width="3.5"/>
+            <ellipse cx="60" cy="86" rx="9" ry="4" fill="none" stroke="var(--wire)" stroke-width="3.5"/>
+            <path d="M69,86 L96,94" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--brass)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">3 · wrap down</text>
+          </g>
+          <g transform="translate(450,0)">
+            <path d="M60,148 L60,58" fill="none" stroke="var(--wire)" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="60" cy="42" r="16" fill="none" stroke="var(--wire)" stroke-width="4.5"/>
+            <ellipse cx="60" cy="66" rx="9" ry="4" fill="none" stroke="var(--wire)" stroke-width="3.5"/>
+            <ellipse cx="60" cy="76" rx="9" ry="4" fill="none" stroke="var(--wire)" stroke-width="3.5"/>
+            <ellipse cx="60" cy="86" rx="9" ry="4" fill="none" stroke="var(--wire)" stroke-width="3.5"/>
+            <ellipse cx="60" cy="128" rx="18" ry="15" fill="var(--amethyst)"/>
+            <rect x="51" y="146" width="18" height="6" rx="3" fill="var(--wire)"/>
+            <path d="M92,52 a13,13 0 1 1 0,0.1" fill="none" stroke="var(--good)" stroke-width="3"/>
+            <path d="M86,52 l4,5 l9,-11" fill="none" stroke="var(--good)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="70" y="180" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">4 · trim &amp; tuck</text>
+          </g>
+        </svg>
+        <figcaption>Technique 3 — the wrapped loop. Slower, permanent, and strong enough to hang a heavy pendant from without a second thought.</figcaption>
+      </figure>
+      <div class="stack">
+        <h3>Making a wrapped wire loop</h3>
+        <ol class="steps">
+          <li>Slide the bead onto the head pin, then bend the wire to <strong>90&nbsp;degrees about <span class="u">3&nbsp;mm</span> above the bead</strong> — not right against it. That gap becomes the wrapped neck.</li>
+          <li>Grip the bend with round-nose pliers and roll the tail over the top jaw into a loop, exactly as in the basic loop. Do not trim yet — you need the long tail.</li>
+          <li>Hold the finished loop flat in your chain-nose pliers so it cannot twist.</li>
+          <li>Take the tail in your fingers (or flat-nose pliers) and <strong>wind it around the neck</strong>, working downward, keeping each coil tight against the last. Two or three coils is plenty.</li>
+          <li>Trim the leftover tail as close to the coil as your flush cutters will reach, <strong>flat side toward the coil</strong>.</li>
+          <li>Squeeze the cut end flat against the neck with chain-nose pliers so nothing snags. Feel it with a fingertip to confirm.</li>
+        </ol>
+        <p class="callout"><b>Use this, not the basic loop, whenever:</b> the piece is a gift, holds a real gemstone, or dangles from an earring you will actually wear. A wrapped loop cannot pull open.</p>
+      </div>
+    </div>
+
+    <div class="technique">
+      <figure class="frames">
+        <svg viewBox="0 0 450 190" role="img" aria-label="Three steps of finishing beading wire: thread through the crimp and clasp and back, squeeze the crimp, and the finished tucked end">
+          <g>
+            <circle cx="112" cy="60" r="15" fill="none" stroke="var(--steel-dark)" stroke-width="4"/>
+            <path d="M8,53 H100 A15,15 0 1 1 100,67 H46" fill="none" stroke="var(--steel-dark)" stroke-width="3"/>
+            <rect x="52" y="44" width="26" height="32" rx="7" fill="var(--brass)" stroke="var(--wire)" stroke-width="3"/>
+            <text x="75" y="176" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">1 · through, around, back</text>
+          </g>
+          <g transform="translate(150,0)">
+            <circle cx="112" cy="60" r="15" fill="none" stroke="var(--steel-dark)" stroke-width="4"/>
+            <path d="M8,53 H100 A15,15 0 1 1 100,67 H46" fill="none" stroke="var(--steel-dark)" stroke-width="3"/>
+            <rect x="56" y="46" width="18" height="28" rx="5" fill="var(--brass)" stroke="var(--wire)" stroke-width="3"/>
+            <path d="M65,50 L65,70" stroke="var(--wire)" stroke-width="2.5"/>
+            <path d="M65,12 L65,32 M58,25 L65,32 L72,25" fill="none" stroke="var(--rose)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="75" y="176" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">2 · fold, then round</text>
+          </g>
+          <g transform="translate(300,0)">
+            <circle cx="112" cy="60" r="15" fill="none" stroke="var(--steel-dark)" stroke-width="4"/>
+            <path d="M8,60 H97" fill="none" stroke="var(--steel-dark)" stroke-width="3"/>
+            <rect x="58" y="50" width="16" height="20" rx="8" fill="var(--brass)" stroke="var(--wire)" stroke-width="3"/>
+            <circle cx="18" cy="60" r="10" fill="var(--rose)"/>
+            <circle cx="40" cy="60" r="10" fill="var(--turquoise)"/>
+            <text x="75" y="176" fill="var(--ink-soft)" font-family="DM Mono, monospace" font-size="12" text-anchor="middle">3 · tail hidden in beads</text>
+          </g>
+        </svg>
+        <figcaption>Technique 4 — the crimped end. The tail is not cut off at the crimp; it is threaded back through the first few beads and only then trimmed.</figcaption>
+      </figure>
+      <div class="stack">
+        <h3>Stringing beads and finishing with a crimp and clasp</h3>
+        <ol class="steps">
+          <li>Cut your beading wire <strong><span class="u">15&nbsp;cm</span> longer than the finished piece</strong>. That extra length is your working room, and you will be glad of it.</li>
+          <li>Thread on <strong>one crimp tube</strong>, then the loop of your clasp.</li>
+          <li>Bring the wire tail back down through the crimp tube, leaving a small loop around the clasp — big enough for the clasp to swing freely, not so big it looks like a mistake. Leave roughly <span class="u">3&nbsp;cm</span> of tail.</li>
+          <li>Slide the crimp up close to the clasp. Check that the <strong>two wires sit side by side inside the crimp, not crossed</strong>.</li>
+          <li>With crimping pliers, squeeze the crimp in the <strong>back (crescent-shaped) notch first</strong>. This folds it into a U with one wire on each side.</li>
+          <li>Turn the folded crimp on its side and squeeze it in the <strong>front (oval) notch</strong> to round it off into a neat little bead.</li>
+          <li>String your beads, feeding the <strong>tail through the first three or four beads</strong> alongside the main wire, then trim the tail flush.</li>
+          <li>Repeat at the other end with the second half of the clasp. Before you crimp, <strong>let the piece hang</strong> — leave a millimetre of slack so it drapes instead of standing stiff.</li>
+        </ol>
+        <p class="callout"><b>If you only have chain-nose pliers:</b> you can flatten a crimp instead of folding it. It is less pretty and slightly weaker, but it holds. Hide it under a crimp cover — a tiny hinged bead that snaps shut over the crimp and looks like a plain metal bead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="band stack-lg">
+    <div class="stack">
+      <span class="chip brass">Module two</span>
+      <h2>Three projects, in the order you should make them</h2>
+      <p class="lede">Each project adds exactly one new skill to the one before it. Make all three in an afternoon and you will have used every technique in Module&nbsp;1 at least once.</p>
+    </div>
+
+    <article class="project a">
+      <div class="project-head">
+        <div class="stack">
+          <h3>Project A · Simple beaded stretch bracelet</h3>
+          <p>No clasp, no loops, no pliers required. Your first finished piece, in about twenty minutes.</p>
+          <p class="difficulty"><span class="dot on"></span><span class="dot"></span><span class="dot"></span> Easiest start</p>
+        </div>
+        <svg viewBox="0 0 200 150" role="img" aria-label="A bracelet made of a ring of coloured beads">
+          <circle cx="148" cy="72" r="11" fill="var(--rose)"/>
+          <circle cx="141.6" cy="48" r="11" fill="var(--turquoise)"/>
+          <circle cx="124" cy="30.4" r="11" fill="var(--brass)"/>
+          <circle cx="100" cy="24" r="11" fill="var(--amethyst)"/>
+          <circle cx="76" cy="30.4" r="11" fill="var(--rose)"/>
+          <circle cx="58.4" cy="48" r="11" fill="var(--turquoise)"/>
+          <circle cx="52" cy="72" r="11" fill="var(--brass)"/>
+          <circle cx="58.4" cy="96" r="11" fill="var(--amethyst)"/>
+          <circle cx="76" cy="113.6" r="11" fill="var(--rose)"/>
+          <circle cx="100" cy="120" r="11" fill="var(--turquoise)"/>
+          <circle cx="124" cy="113.6" r="11" fill="var(--brass)"/>
+          <circle cx="141.6" cy="96" r="11" fill="var(--amethyst)"/>
+        </svg>
+      </div>
+      <div class="project-body">
+        <div class="kit">
+          <div>
+            <h4>Tools needed</h4>
+            <ul>
+              <li>Sharp scissors</li>
+              <li>Bead mat or a folded tea towel</li>
+              <li>Tape measure or ruler</li>
+              <li>A bead stopper, or a small binder clip</li>
+              <li>Chain-nose pliers <em>(optional, for tightening the knot)</em></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Materials needed</h4>
+            <ul>
+              <li><span class="u">0.8&nbsp;mm</span> clear elastic beading cord</li>
+              <li>Around <strong>20 round beads</strong> at <span class="u">8&nbsp;mm</span> — buy 25 so you have spares</li>
+              <li>GS-Hypo Cement or clear nail polish</li>
+              <li>Optional: one large-holed bead to hide the knot</li>
+            </ul>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><strong>Measure your wrist</strong> snugly with the tape measure. Say it reads <span class="u">17&nbsp;cm</span>.</li>
+          <li><strong>Subtract about <span class="u">1&nbsp;cm</span></strong> — a stretch bracelet should sit slightly smaller than your wrist so it does not slide over your hand. Your target is <span class="u">16&nbsp;cm</span> of beads. At <span class="u">8&nbsp;mm</span> each, that is 20 beads, so lay out 20 and check.</li>
+          <li>Cut about <span class="u">30&nbsp;cm</span> of cord — far more than you need. Clip a bead stopper to one end.</li>
+          <li><strong>Pre-stretch the cord</strong> by pulling it firmly between your hands a few times. Skipping this is why bracelets go baggy after a week.</li>
+          <li>Lay your beads out on the mat in the order you want <em>before</em> you thread anything. Look at the line from a distance; fix what bothers you now.</li>
+          <li>String the beads. Keep the strand flat on the mat so nothing rolls away.</li>
+          <li>Remove the stopper and tie a <strong>surgeon's knot</strong>: a normal overhand knot but pass the end through <em>twice</em> instead of once, pull snug, then tie a second overhand knot on top of it.</li>
+          <li><strong>Pull the knot as tight as you can</strong> while keeping the beads gathered — no gaps. Grip the cord either side of the knot with pliers if your fingers slip.</li>
+          <li>Put a pinhead of GS-Hypo Cement on the knot. <strong>Never use superglue</strong> — cyanoacrylate turns elastic brittle and the bracelet will snap.</li>
+          <li>Let it cure for <strong>at least an hour</strong>. Then trim the tails to <span class="u">2&nbsp;mm</span> and slide the knot inside the nearest large-holed bead to hide it.</li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="project b">
+      <div class="project-head">
+        <div class="stack">
+          <h3>Project B · Wire-wrapped drop earrings</h3>
+          <p>Your first real wirework. Two matching wrapped loops, and you own the technique for life.</p>
+          <p class="difficulty"><span class="dot on"></span><span class="dot on"></span><span class="dot"></span> Adds wrapped loops</p>
+        </div>
+        <svg viewBox="0 0 200 150" role="img" aria-label="A pair of earrings, each a bead drop hanging from a hook ear wire">
+          <g>
+            <path d="M70,30 C46,30 46,60 70,60" fill="none" stroke="var(--steel-dark)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="70" cy="68" r="8" fill="none" stroke="var(--steel-dark)" stroke-width="3"/>
+            <path d="M70,76 L70,86" stroke="var(--wire)" stroke-width="3.5" stroke-linecap="round"/>
+            <ellipse cx="70" cy="86" rx="7" ry="3" fill="none" stroke="var(--wire)" stroke-width="2.5"/>
+            <ellipse cx="70" cy="110" rx="16" ry="21" fill="var(--turquoise)"/>
+            <circle cx="70" cy="136" r="5" fill="var(--brass)"/>
+          </g>
+          <g>
+            <path d="M130,30 C106,30 106,60 130,60" fill="none" stroke="var(--steel-dark)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="130" cy="68" r="8" fill="none" stroke="var(--steel-dark)" stroke-width="3"/>
+            <path d="M130,76 L130,86" stroke="var(--wire)" stroke-width="3.5" stroke-linecap="round"/>
+            <ellipse cx="130" cy="86" rx="7" ry="3" fill="none" stroke="var(--wire)" stroke-width="2.5"/>
+            <ellipse cx="130" cy="110" rx="16" ry="21" fill="var(--turquoise)"/>
+            <circle cx="130" cy="136" r="5" fill="var(--brass)"/>
+          </g>
+        </svg>
+      </div>
+      <div class="project-body">
+        <div class="kit">
+          <div>
+            <h4>Tools needed</h4>
+            <ul>
+              <li>Round-nose pliers</li>
+              <li>Chain-nose pliers</li>
+              <li>Flat-nose pliers <em>(a second gripping hand)</em></li>
+              <li>Flush cutters</li>
+              <li>Safety glasses</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Materials needed</h4>
+            <ul>
+              <li>2 ear wires (french hooks) — <strong>surgical steel or sterling</strong> if anyone in the house reacts to nickel</li>
+              <li>2 head pins, <span class="u">20&nbsp;gauge</span>, about <span class="u">50&nbsp;mm</span> long</li>
+              <li>2 matching feature beads, <span class="u">8–10&nbsp;mm</span></li>
+              <li>4 small spacer beads, <span class="u">3&nbsp;mm</span></li>
+            </ul>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>Build <strong>both earrings at the same time</strong>, one step at a time on each. This is the whole secret to a matching pair.</li>
+          <li>On each head pin, slide on: one spacer, the feature bead, one spacer. The spacers stop the bead sitting hard against the metal and let it swing.</li>
+          <li>Grip the head pin with chain-nose pliers <strong><span class="u">3&nbsp;mm</span> above the top spacer</strong> and bend to 90 degrees. Do the second one and hold them side by side — the bends should be level.</li>
+          <li>Make a <strong>wrapped loop</strong> on each (Technique&nbsp;3): roll the loop with round-nose pliers, hold the loop flat, wind two or three tight coils down the neck, trim and tuck the end.</li>
+          <li>Compare the two dangles. If one is longer, unwind and redo it now — you will notice the difference in a mirror forever otherwise.</li>
+          <li>Open the loop at the bottom of an ear wire <strong>by twisting it sideways</strong>, exactly like a jump ring. Never pull it open.</li>
+          <li>Hook the dangle's wrapped loop on, and twist the ear wire's loop closed until the join is flush.</li>
+          <li>Hang the pair from a pencil held level. Adjust until the two beads sit at the same height, then run a fingertip over every cut end.</li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="project c">
+      <div class="project-head">
+        <div class="stack">
+          <h3>Project C · Pendant necklace on a chain</h3>
+          <p>Fast, forgiving, and the fastest route to something you will actually wear out of the house.</p>
+          <p class="difficulty"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span> Adds jump rings &amp; bails</p>
+        </div>
+        <svg viewBox="0 0 200 150" role="img" aria-label="A pendant hanging from the centre of a chain necklace">
+          <path d="M30,26 Q100,110 170,26" fill="none" stroke="var(--steel-dark)" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 5"/>
+          <circle cx="100" cy="78" r="9" fill="none" stroke="var(--wire)" stroke-width="4"/>
+          <path d="M100,88 L124,112 L100,140 L76,112 Z" fill="var(--amethyst)"/>
+          <path d="M100,100 Q103,110 113,112 Q103,114 100,124 Q97,114 87,112 Q97,110 100,100 Z" fill="var(--paper)" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="project-body">
+        <div class="kit">
+          <div>
+            <h4>Tools needed</h4>
+            <ul>
+              <li>Chain-nose pliers</li>
+              <li>Flat-nose pliers <em>(two pliers, one per hand)</em></li>
+              <li>Round-nose pliers and flush cutters, <em>if you are making a bail</em></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Materials needed</h4>
+            <ul>
+              <li>A finished chain with a clasp, <span class="u">45&nbsp;cm</span> / 18 in — the length that sits just below the collarbone</li>
+              <li>One pendant or large focal bead</li>
+              <li>One jump ring, <span class="u">6&nbsp;mm</span>, <span class="u">18&nbsp;gauge</span></li>
+              <li><em>If the pendant has a drilled hole rather than a loop:</em> <span class="u">10&nbsp;cm</span> of <span class="u">20&nbsp;gauge</span> half-hard wire</li>
+            </ul>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><strong>Look at how your pendant is drilled.</strong> If it already has a loop or a bail, go to step&nbsp;4. If it has a bare hole through it, you will make a bail first.</li>
+          <li>To make a bail: thread the <span class="u">20&nbsp;gauge</span> wire through the hole, bend both ends up, and cross them just above the stone. Bend one end to 90&nbsp;degrees.</li>
+          <li>Make a <strong>wrapped loop</strong> with that bent end, winding the tail around the other wire and the neck together. Trim both tails and tuck them flat.</li>
+          <li>Find the true centre of the chain by holding it doubled — the fold is the middle link.</li>
+          <li><strong>Open the jump ring by twisting</strong> (Technique&nbsp;1). Thread on the pendant's loop, then the chain's centre link.</li>
+          <li>Twist the ring closed until the join is invisible. <strong>Test it</strong>: hold the pendant and give the chain a firm tug. A ring that opens on the bench would have opened on the street.</li>
+          <li>Hang the necklace up and look at it from the front. If the pendant leans, the jump ring is passing through the bail at an angle — open it, reseat it, close it again.</li>
+        </ol>
+        <p class="callout"><b>Length cheat sheet:</b> <span class="u">40&nbsp;cm</span>/16 in sits at the base of the neck · <span class="u">45&nbsp;cm</span>/18 in on the collarbone · <span class="u">50&nbsp;cm</span>/20 in just below · <span class="u">60&nbsp;cm</span>/24 in mid-chest. When in doubt for a gift, 18 inches suits almost everyone.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="fixes">
+  <div class="band stack-lg">
+    <div class="stack">
+      <span class="chip rose">Chapter five</span>
+      <h2>When it goes wrong — and it will</h2>
+      <p class="lede">Everything below happened to every jeweler you admire, usually in their first month. Each one has a fix.</p>
+    </div>
+
+    <div class="fixes">
+      <div class="fix">
+        <div class="problem">The crimp is squashed flat and sharp</div>
+        <div class="answer">You over-crimped. A crimp is compressed only until the wires cannot slide — not until it is a razor. Cut it off, slide on a fresh one and use both notches: crescent first to fold, oval second to round. Crimps cost about a penny each; never try to rescue one.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">Every loop comes out a different size</div>
+        <div class="answer">You are gripping at a different spot on the round-nose cone each time. Draw a permanent-marker line on the jaw and always grip on that line. Re-mark it when it wears off.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The wire has tooth marks and scratches all over it</div>
+        <div class="answer">Serrated jaws, or squeezing far too hard. Replace serrated pliers with smooth ones, ease off the grip, and for the final straightening pass use nylon-jaw pliers — or wrap a strip of masking tape around your plier jaws.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The jump ring keeps gaping open</div>
+        <div class="answer">It was pulled apart sideways at some point and is now an oval, or the wire is too soft. Start with a fresh ring, twist rather than pull, and close it slightly <em>past</em> flush so the ends spring together. For anything heavy, move up to <span class="u">18&nbsp;gauge</span> or use a soldered ring.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The wire is wavy and refuses to sit straight</div>
+        <div class="answer">Dead-soft wire that has been handled too much. Pull the length through a folded scrap of nylon or a soft cloth a few times to straighten and work-harden it — and buy <strong>half-hard</strong> next time for anything structural.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The stretch bracelet snapped after two days</div>
+        <div class="answer">Usually one of four things: cord too thin for the bead weight (go up to <span class="u">1&nbsp;mm</span>), sharp bead holes sawing through it (smooth them with a bead reamer), the cord was never pre-stretched, or superglue was used on the knot. Use GS-Hypo Cement and a double surgeon's knot.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The finished bracelet does not fit</div>
+        <div class="answer">You measured the beads but forgot the clasp. On a clasped bracelet, <strong>add <span class="u">1.5&nbsp;cm</span> to your wrist measurement for comfort, then subtract the length of the clasp</strong> before you decide how many beads to string.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The necklace is stiff and kinks near the ends</div>
+        <div class="answer">You strung it too tightly. Beading wire needs a millimetre or two of slack so the strand can drape. Before crimping the second end, let the whole thing hang and see how it falls.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">A cut end scratches the wearer</div>
+        <div class="answer">The cut was made with the bevelled face of the cutters toward the piece, or the tail was never tucked. Cut <strong>flat side toward the work</strong>, squeeze the end flat with chain-nose pliers, then run a fingertip over it. Your fingertip is a better inspector than your eyes.</div>
+      </div>
+      <div class="fix">
+        <div class="problem">The flush cutters suddenly leave a ragged end</div>
+        <div class="answer">Something hardened went through them — memory wire or steel beading cable. The notch is permanent. Keep a cheap pair of snips for hard materials and never let them near your good cutters again.</div>
+      </div>
+    </div>
+
+    <div class="stack">
+      <h3>Sourcing well on a small budget</h3>
+      <div class="tips">
+        <div class="tip">
+          <b>Spend on tools, save on materials</b>
+          One good pair of round-nose pliers outlives three cheap ones and does not mark your wire. Meanwhile, learn on copper and glass — a practice loop in copper costs about a cent.
+        </div>
+        <div class="tip">
+          <b>Buy findings by the hundred, in one finish</b>
+          Jump rings, head pins and crimps are far cheaper in bulk, and sticking to a single finish — all silver-tone or all gold-tone — is what makes a beginner's work look deliberate.
+        </div>
+        <div class="tip">
+          <b>Buy beads by the strand</b>
+          A <span class="u">40&nbsp;cm</span> strand almost always works out cheaper per bead than loose ones, and gives you enough matching beads to actually finish a piece.
+        </div>
+        <div class="tip">
+          <b>Raid the charity shop</b>
+          Broken costume necklaces are a bag of clasps, chain and beads for pocket money, and taking one apart teaches you more about construction than any tutorial.
+        </div>
+        <div class="tip">
+          <b>Know what the labels mean</b>
+          <strong>Silver-tone</strong> is base metal with a colour. <strong>Silver-plated</strong> is a thin real layer that will wear through. <strong>Sterling (925)</strong> is solid. Practise in the first, gift in the last.
+        </div>
+        <div class="tip">
+          <b>Buy ear wires you can vouch for</b>
+          Anything touching a piercing should be <strong>surgical steel, sterling, niobium or titanium</strong>. Nickel-plated hooks are the single most common cause of "I can't wear earrings".
+        </div>
+        <div class="tip">
+          <b>Skip the mystery mixed lot</b>
+          A bargain bag of assorted findings is usually a bag of things that do not match anything else you own. Buy the specific parts your next three projects need.
+        </div>
+        <div class="tip">
+          <b>Sort it the day it arrives</b>
+          A cheap compartment box with a label on each lid saves more money than any discount, because you stop re-buying <span class="u">5&nbsp;mm</span> jump rings you already have three packs of.
+        </div>
+      </div>
+    </div>
+
+    <div class="safety">
+      <h3>Five habits of people whose work looks professional</h3>
+      <ul>
+        <li><strong>Make a full practice run in copper first.</strong> Not a sample loop — the whole piece. You will find the design problem on the copper one.</li>
+        <li><strong>Lay the design out before threading anything.</strong> A bead mat with a groove, or just a folded towel, and a step back to look at it from across the room.</li>
+        <li><strong>Build pairs side by side</strong>, one step at a time on each, instead of finishing one earring and then trying to remember what you did.</li>
+        <li><strong>Inspect with your fingertips, not your eyes.</strong> Every join, every cut end, every clasp. If it catches skin, it is not finished.</li>
+        <li><strong>Keep the failures in a jar.</strong> Look at them after three months. That jar is the clearest proof you will ever get that you are improving.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="spine stack">
+    <p><strong>You now know enough to make almost anything.</strong> Everything more advanced — chainmaille, bead weaving, soldering, resin — is built on the four techniques in Module&nbsp;1.</p>
+    <p>Next up, when you are ready: pick <em>one</em> new technique, not three, and make five of the same thing in it.</p>
+  </div>
+</footer>
